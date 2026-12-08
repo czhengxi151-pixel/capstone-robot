@@ -1,0 +1,17 @@
+.venv/
+.envs/
+/gazebo/build/
+/gazebo/install/
+/gazebo/log/
+/gazebo/work/
+/gazebo/act_ppo/output_simulation/
+/lerobot/data/
+/lerobot/outputs/
+/lerobot/work/
+/lerobot/calibration/*/*.json
+__pycache__/
+.pytest_cache/
+*.safetensors
+*.parquet
+*.mp4
+.env

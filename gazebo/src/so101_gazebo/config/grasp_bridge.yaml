@@ -1,0 +1,83 @@
+- ros_topic_name: /clock
+  gz_topic_name: /clock
+  ros_type_name: rosgraph_msgs/msg/Clock
+  gz_type_name: gz.msgs.Clock
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /top_camera/image_raw
+  gz_topic_name: /top_camera/image_raw
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /top_camera/camera_info
+  gz_topic_name: /top_camera/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  gz_type_name: gz.msgs.CameraInfo
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /gripper_camera/image_raw
+  gz_topic_name: /gripper_camera/image_raw
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /gripper_camera/camera_info
+  gz_topic_name: /gripper_camera/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  gz_type_name: gz.msgs.CameraInfo
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /so101/table_contacts
+  gz_topic_name: /world/grasp_world/model/table/link/table_link/sensor/table_contact_sensor/contact
+  ros_type_name: ros_gz_interfaces/msg/Contacts
+  gz_type_name: gz.msgs.Contacts
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /so101/cube_contacts
+  gz_topic_name: /world/grasp_world/model/cube/link/link/sensor/cube_contact_sensor/contact
+  ros_type_name: ros_gz_interfaces/msg/Contacts
+  gz_type_name: gz.msgs.Contacts
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /top_camera/segmentation/labels_map
+  gz_topic_name: /top_camera/segmentation/labels_map
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+  lazy: true
+
+- ros_topic_name: /top_camera/segmentation/colored_map
+  gz_topic_name: /top_camera/segmentation/colored_map
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+  lazy: true
+
+- ros_topic_name: /top_camera/segmentation/camera_info
+  gz_topic_name: /top_camera/segmentation/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  gz_type_name: gz.msgs.CameraInfo
+  direction: GZ_TO_ROS
+  lazy: true
+
+- ros_topic_name: /gripper_camera/segmentation/labels_map
+  gz_topic_name: /gripper_camera/segmentation/labels_map
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+  lazy: true
+
+- ros_topic_name: /gripper_camera/segmentation/colored_map
+  gz_topic_name: /gripper_camera/segmentation/colored_map
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+  lazy: true
+
+- ros_topic_name: /gripper_camera/segmentation/camera_info
+  gz_topic_name: /gripper_camera/segmentation/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  gz_type_name: gz.msgs.CameraInfo
+  direction: GZ_TO_ROS
+  lazy: true

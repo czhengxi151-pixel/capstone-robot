@@ -1,0 +1,8 @@
+/.venv/
+/.envs/
+/work/
+/data/
+/outputs/*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
